@@ -1,28 +1,42 @@
-# 👋 Olá, Mundo! Eu sou o Samuel! :)
+# Hey! I'm Samuel 👋
 
-**Graduando em Análise e Desenvolvimento de Sistemas**  
-- Tenho foco e conhecimento em back-end 
-- Busco oportunidades no momento
+### Software Engineering Student | Aspiring Front-end Developer
+
+I'm a Software Engineering student from Brazil, interested in **Web Development** and building useful, user-friendly applications.
+
+I'm currently focusing on **Front-end Development**, improving my skills in HTML, CSS, JavaScript and Angular. I also have experience with Python, SQL and Git, and enjoy learning new technologies through personal projects and hands-on practice.
+
+### About me
+
+- 🎓 Software Engineering student.
+- 💻 Focused on Front-end and Web Development.
+- 🌱 Currently learning and improving my skills in Angular, JavaScript and TypeScript.
+- 🧩 Interested in Responsive Web Design, UI Development and problem-solving.
+- 🔎 Looking for an entry-level or Junior Front-end Developer opportunity.
+- 🇧🇷 Based in Brazil, open to remote opportunities.
+
+### Technical Skills
+
+**Front-end Development**
+
+HTML5 · CSS3 · JavaScript · Angular · TypeScript
+
+**Programming & Databases**
+
+Python · SQL · MySQL · SQLite
+
+**Tools**
+
+Git · GitHub · VS Code
+
+### Projects
+
+Here you'll find projects from my studies, personal experiments and practical exercises. I'm constantly learning, improving my code and exploring new ways to build applications.
+
+### Let's connect!
+
+[LinkedIn](https://www.linkedin.com/in/samuel-lamego-ribeiro/) · [GitHub](https://github.com/SamuelLRibeiro)
 
 ---
 
-## Tecnologias e Ferramentas que eu utilizo
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/>
-  <img align="center" alt="HTML" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
-  <img align="center" alt="CSS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/>
-  <img align="center" alt="JavaScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"/>
-</div>
-
----
-
-##  Como falar comigo
-
-<div> 
-  <a href="https://www.linkedin.com/in/samuel-lamego-ribeiro/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</div>
-
----
+*Thanks for visiting my profile! Feel free to check out my repositories.*
